@@ -78,9 +78,9 @@ This project delivers an end-to-end machine learning solution to:
 - Deploy model as an API
 
 ## Author
-[Your Name]  
-Final Year Project – [Your University]  
-LinkedIn: [Your LinkedIn Profile]
+jaydeep ghosh  
+Final Year Project  
+LinkedIn: https://www.linkedin.com/in/jaydeep-ghosh16
 
 ---
 
